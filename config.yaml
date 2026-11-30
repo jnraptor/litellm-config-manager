@@ -373,7 +373,7 @@ model_list:
     cache_read_input_token_cost: 3.0e-08
   model_info:
     max_input_tokens: 1048576
-    max_output_tokens: 943717
+    max_output_tokens: 131072
     supports_vision: true
 - model_name: glm-5.3-flash
   litellm_params:
@@ -393,12 +393,12 @@ model_list:
   litellm_params:
     model: openrouter/z-ai/glm-5.3-flash
     order: 5
-    input_cost_per_token: 1.5e-07
-    output_cost_per_token: 5.0e-07
+    input_cost_per_token: 3.56e-08
+    output_cost_per_token: 8.15e-08
     cache_read_input_token_cost: 3.0e-08
   model_info:
     max_input_tokens: 1048576
-    max_output_tokens: 943717
+    max_output_tokens: 131072
     supports_vision: true
 - litellm_params:
     api_base: os.environ/AZURE_OPENAI_API_BASE_SWEDEN
@@ -766,8 +766,8 @@ model_list:
     order: 4
     api_base: https://api.kilo.ai/api/gateway
     api_key: os.environ/KILO_API_KEY
-    input_cost_per_token: 7.0e-08
-    output_cost_per_token: 2.81e-07
+    input_cost_per_token: 5.0e-08
+    output_cost_per_token: 2.0e-07
     cache_read_input_token_cost: 3.0e-09
   model_info:
     max_input_tokens: 1048576
@@ -790,9 +790,9 @@ model_list:
   litellm_params:
     model: openrouter/tencent/hy4-flash
     order: 5
-    input_cost_per_token: 3.5e-08
-    output_cost_per_token: 1.405e-07
-    cache_read_input_token_cost: 1.5e-09
+    input_cost_per_token: 7.0e-08
+    output_cost_per_token: 2.81e-07
+    cache_read_input_token_cost: 3.0e-09
   model_info:
     max_input_tokens: 1048576
     max_output_tokens: 65536
