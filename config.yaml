@@ -232,7 +232,7 @@ model_list:
     cache_read_input_token_cost: 7.0e-09
   model_info:
     max_input_tokens: 1048576
-    max_output_tokens: 393216
+    max_output_tokens: 384000
     supports_vision: true
 - model_name: deepseek-v4.1-flash-1017
   litellm_params:
@@ -251,12 +251,12 @@ model_list:
   litellm_params:
     model: openrouter/deepseek/deepseek-v4.1-flash-1017
     order: 5
-    input_cost_per_token: 1.5e-07
-    output_cost_per_token: 6.0e-07
-    cache_read_input_token_cost: 3.0e-09
+    input_cost_per_token: 2.0e-08
+    output_cost_per_token: 2.0e-07
+    cache_read_input_token_cost: 1.0e-09
   model_info:
     max_input_tokens: 1048576
-    max_output_tokens: 393216
+    max_output_tokens: 384000
     supports_vision: true
 - model_name: gemini-4-hydrogen
   litellm_params:
@@ -843,7 +843,7 @@ model_list:
     cache_read_input_token_cost: 3.0e-08
   model_info:
     max_input_tokens: 1048576
-    max_output_tokens: 131072
+    max_output_tokens: 262144
     supports_vision: true
 - model_name: inkling-2-small
   litellm_params:
