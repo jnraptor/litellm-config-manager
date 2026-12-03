@@ -153,6 +153,22 @@
             ]
           }
         },
+        "glm-5.4": {
+          "name": "glm-5.4",
+          "limit": {
+            "context": 1048576,
+            "output": 943718
+          },
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          }
+        },
         "gpt-5-nano": {
           "name": "gpt-5-nano",
           "limit": {

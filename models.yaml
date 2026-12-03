@@ -191,3 +191,10 @@ models:
       openrouter: thinkingmachines/inkling-2-mini
       kilo: thinkingmachines/inkling-2-mini
       fireworks: accounts/fireworks/models/inkling-2-mini
+  glm-5.4:
+    display_name: glm-5.4
+    description: ''
+    providers:
+      openrouter: z-ai/glm-5.4
+      kilo: z-ai/glm-5.4
+      requesty: glm-5.4
