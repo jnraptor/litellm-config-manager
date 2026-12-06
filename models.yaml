@@ -198,3 +198,10 @@ models:
       openrouter: z-ai/glm-5.4
       kilo: z-ai/glm-5.4
       requesty: glm-5.4
+  minimax-m4:
+    display_name: minimax-m4
+    description: ''
+    providers:
+      openrouter: minimax/minimax-m4
+      kilo: minimax/minimax-m4
+      requesty: minimaxi/minimax-m4
