@@ -188,3 +188,8 @@ models:
       openrouter: minimax/minimax-m4
       kilo: minimax/minimax-m4
       requesty: minimaxi/minimax-m4
+  deepseek-v4.1-flash-1214:
+    display_name: deepseek-v4.1-flash-1214
+    description: ''
+    providers:
+      requesty: deepseek/deepseek-v4.1-flash-1214

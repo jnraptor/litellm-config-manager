@@ -103,6 +103,21 @@
             ]
           }
         },
+        "deepseek-v4.1-flash-1214": {
+          "name": "deepseek-v4.1-flash-1214",
+          "limit": {
+            "context": 1000000,
+            "output": 384000
+          },
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          }
+        },
         "glm-5.3-flash": {
           "name": "glm-5.3-flash",
           "limit": {
@@ -266,7 +281,7 @@
           "name": "inkling-2-mini",
           "limit": {
             "context": 1048576,
-            "output": 65536
+            "output": 943718
           },
           "modalities": {
             "input": [
