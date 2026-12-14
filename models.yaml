@@ -192,4 +192,6 @@ models:
     display_name: deepseek-v4.1-flash-1214
     description: ''
     providers:
+      openrouter: deepseek/deepseek-v4.1-flash-1214
+      kilo: deepseek/deepseek-v4.1-flash-1214
       requesty: deepseek/deepseek-v4.1-flash-1214
