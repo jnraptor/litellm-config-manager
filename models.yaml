@@ -194,4 +194,4 @@ models:
     providers:
       openrouter: deepseek/deepseek-v4.1-flash-1214
       kilo: deepseek/deepseek-v4.1-flash-1214
-      requesty: deepseek/deepseek-v4.1-flash-1214
+      requesty: deepseek-v4.1-flash-1214
