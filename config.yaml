@@ -1126,7 +1126,7 @@ model_list:
 - litellm_params:
     complexity_router_config:
       tiers:
-        COMPLEX: deepseek-v4.1-flash
+        COMPLEX: deepseek-v4.1-flash-1214
         MEDIUM: minimax-m3.1-flash
         REASONING: kimi-k3.1-pro
         SIMPLE: glm-5.3-flash
