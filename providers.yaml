@@ -344,6 +344,9 @@ providers:
     - MS-Decision-1.1
     - MAI-Image-2.7
     - MAI-Image-2.7-Flash
+    - gpt-6.3-astra
+    - gpt-image-2.6-flare
+    - gpt-image-2.6-sunburst
     api_base_config: null
     api_key_env: null
     order: 4

@@ -186,3 +186,10 @@ models:
       openrouter: deepseek/deepseek-v4.1-flash-1214
       kilo: deepseek/deepseek-v4.1-flash-1214
       requesty: deepseek-v4.1-flash-1214
+  gpt-6.3-astra:
+    display_name: gpt-6.3-astra
+    description: ''
+    providers:
+      openrouter: openai/gpt-6.3-astra
+      kilo: openai/gpt-6.3-astra
+      requesty: gpt-6.3-astra

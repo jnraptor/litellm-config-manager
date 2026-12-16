@@ -246,6 +246,7 @@ model_list:
   model_info:
     max_input_tokens: 1048576
     max_output_tokens: 64000
+    supports_vision: true
 - model_name: deepseek-v4.1-flash-1214
   litellm_params:
     model: openrouter/deepseek/deepseek-v4.1-flash-1214
@@ -622,6 +623,70 @@ model_list:
     supports_vision: true
     supports_pdf_input: true
 - litellm_params:
+    api_base: os.environ/AZURE_OPENAI_API_BASE_SWEDEN
+    api_key: os.environ/AZURE_OPENAI_API_KEY_SWEDEN
+    model: azure_ai/gpt-6.3-astra
+    order: 4
+    rpm: 150
+    tpm: 150000
+    input_cost_per_token: 8.0e-06
+    output_cost_per_token: 4.0e-05
+    cache_read_input_token_cost: 4.0000000000000003e-07
+    cache_creation_input_token_cost: 1.0e-05
+  model_info:
+    base_model: azure_ai/gpt-6.3-astra
+    max_input_tokens: 1050000
+    max_output_tokens: 128000
+    supports_vision: true
+    supports_pdf_input: true
+  model_name: gpt-6.3-astra
+- model_name: gpt-6.3-astra
+  litellm_params:
+    model: openai/openai/gpt-6.3-astra
+    order: 4
+    api_base: https://api.kilo.ai/api/gateway
+    api_key: os.environ/KILO_API_KEY
+    input_cost_per_token: 8.0e-06
+    output_cost_per_token: 4.0e-05
+    cache_creation_input_token_cost: 1.0e-05
+    cache_read_input_token_cost: 4.0e-07
+  model_info:
+    max_input_tokens: 1050000
+    max_output_tokens: 128000
+    supports_vision: true
+    supports_pdf_input: true
+    supports_audio_input: true
+- model_name: gpt-6.3-astra
+  litellm_params:
+    model: openai/gpt-6.3-astra
+    order: 5
+    api_base: https://router.requesty.ai/v1
+    api_key: os.environ/REQUESTY_API_KEY
+    input_cost_per_token: 8.0e-06
+    output_cost_per_token: 4.0e-05
+    cache_creation_input_token_cost: 1.0e-05
+    cache_read_input_token_cost: 4.0e-07
+  model_info:
+    max_input_tokens: 1050000
+    max_output_tokens: 128000
+    supports_vision: true
+    supports_pdf_input: true
+    supports_audio_input: true
+- model_name: gpt-6.3-astra
+  litellm_params:
+    model: openrouter/openai/gpt-6.3-astra
+    order: 5
+    input_cost_per_token: 8.0e-06
+    output_cost_per_token: 4.0e-05
+    cache_creation_input_token_cost: 1.0e-05
+    cache_read_input_token_cost: 4.0e-07
+  model_info:
+    max_input_tokens: 1050000
+    max_output_tokens: 128000
+    supports_vision: true
+    supports_pdf_input: true
+    supports_audio_input: true
+- litellm_params:
     api_base: os.environ/AZURE_OPENAI_API_BASE
     api_key: os.environ/AZURE_OPENAI_API_KEY
     input_cost_per_token: 5.0e-06
@@ -694,6 +759,32 @@ model_list:
   litellm_params:
     model: openrouter/openai/gpt-image-2.5-sunburst
     order: 5
+- litellm_params:
+    api_base: os.environ/AZURE_OPENAI_API_BASE
+    api_key: os.environ/AZURE_OPENAI_API_KEY
+    input_cost_per_token: 5.0e-06
+    model: azure/gpt-image-2.6-flare
+    order: 4
+    output_cost_per_token: 3.0e-05
+    rpm: 2
+  model_info:
+    base_model: azure/gpt-image-2.6-flare
+    mode: image_generation
+    supports_vision: true
+  model_name: gpt-image-2.6-flare
+- litellm_params:
+    api_base: os.environ/AZURE_OPENAI_API_BASE
+    api_key: os.environ/AZURE_OPENAI_API_KEY
+    input_cost_per_token: 5.0e-06
+    model: azure/gpt-image-2.6-sunburst
+    order: 4
+    output_cost_per_token: 3.0e-05
+    rpm: 2
+  model_info:
+    base_model: azure/gpt-image-2.6-sunburst
+    mode: image_generation
+    supports_vision: true
+  model_name: gpt-image-2.6-sunburst
 - model_name: hy4-flash
   litellm_params:
     model: fireworks_ai/accounts/fireworks/models/hy4-flash
@@ -821,8 +912,8 @@ model_list:
   litellm_params:
     model: openrouter/thinkingmachines/inkling-2-small
     order: 5
-    input_cost_per_token: 3.0e-07
-    output_cost_per_token: 1.0e-06
+    input_cost_per_token: 1.5e-07
+    output_cost_per_token: 5.0e-07
     cache_read_input_token_cost: 3.0e-08
   model_info:
     max_input_tokens: 1048576
@@ -961,9 +1052,9 @@ model_list:
     order: 4
     api_base: https://api.kilo.ai/api/gateway
     api_key: os.environ/KILO_API_KEY
-    input_cost_per_token: 1.5e-07
-    output_cost_per_token: 6.0e-07
-    cache_read_input_token_cost: 1.5e-08
+    input_cost_per_token: 9.0e-08
+    output_cost_per_token: 4.5e-07
+    cache_read_input_token_cost: 7.5e-09
   model_info:
     max_input_tokens: 1048576
     max_output_tokens: 524288
@@ -985,9 +1076,9 @@ model_list:
   litellm_params:
     model: openrouter/minimax/minimax-m3.1-flash
     order: 5
-    input_cost_per_token: 7.5e-08
-    output_cost_per_token: 3.0e-07
-    cache_read_input_token_cost: 7.5e-09
+    input_cost_per_token: 1.5e-07
+    output_cost_per_token: 6.0e-07
+    cache_read_input_token_cost: 1.5e-08
   model_info:
     max_input_tokens: 1048576
     max_output_tokens: 524288

@@ -222,6 +222,24 @@
             ]
           }
         },
+        "gpt-6.3-astra": {
+          "name": "gpt-6.3-astra",
+          "limit": {
+            "context": 1050000,
+            "output": 128000
+          },
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "pdf",
+              "audio"
+            ],
+            "output": [
+              "text"
+            ]
+          }
+        },
         "gpt-image-2.5-flare": {
           "name": "gpt-image-2.5-flare",
           "modalities": {
