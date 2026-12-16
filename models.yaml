@@ -119,14 +119,6 @@ models:
       openrouter: openai/gpt-6.2-sol
       kilo: openai/gpt-6.2-sol
       requesty: gpt-6.2-sol
-  inkling-2-small:
-    display_name: inkling-2-small
-    description: ''
-    providers:
-      openrouter: thinkingmachines/inkling-2-small
-      kilo: thinkingmachines/inkling-2-small
-      fireworks: accounts/fireworks/models/inkling-2-small
-      requesty: nebius/inkling-2-small
   hy4-flash:
     display_name: hy4-flash
     description: ''
@@ -143,13 +135,6 @@ models:
       kilo: qwen/qwen4-max
       fireworks: accounts/fireworks/models/qwen4-max
       requesty: fireworks/qwen4-max
-  inkling-2-mini:
-    display_name: inkling-2-mini
-    description: ''
-    providers:
-      openrouter: thinkingmachines/inkling-2-mini
-      kilo: thinkingmachines/inkling-2-mini
-      fireworks: accounts/fireworks/models/inkling-2-mini
   glm-5.4:
     display_name: glm-5.4
     description: ''
