@@ -503,67 +503,6 @@ model_list:
 - litellm_params:
     api_base: os.environ/AZURE_OPENAI_API_BASE_SWEDEN
     api_key: os.environ/AZURE_OPENAI_API_KEY_SWEDEN
-    model: azure_ai/gpt-6.2-astra
-    order: 4
-    rpm: 150
-    tpm: 150000
-    input_cost_per_token: 8.0e-06
-    output_cost_per_token: 4.0e-05
-    cache_read_input_token_cost: 4.0000000000000003e-07
-    cache_creation_input_token_cost: 1.0e-05
-  model_info:
-    base_model: azure_ai/gpt-6.2-astra
-    max_input_tokens: 1050000
-    max_output_tokens: 128000
-    supports_vision: true
-    supports_pdf_input: true
-  model_name: gpt-6.2-astra
-- model_name: gpt-6.2-astra
-  litellm_params:
-    model: openai/openai/gpt-6.2-astra
-    order: 4
-    api_base: https://api.kilo.ai/api/gateway
-    api_key: os.environ/KILO_API_KEY
-    input_cost_per_token: 8.0e-06
-    output_cost_per_token: 4.0e-05
-    cache_creation_input_token_cost: 1.0e-05
-    cache_read_input_token_cost: 4.0e-07
-  model_info:
-    max_input_tokens: 1050000
-    max_output_tokens: 128000
-    supports_vision: true
-    supports_pdf_input: true
-- model_name: gpt-6.2-astra
-  litellm_params:
-    model: openai/gpt-6.2-astra
-    order: 5
-    api_base: https://router.requesty.ai/v1
-    api_key: os.environ/REQUESTY_API_KEY
-    input_cost_per_token: 8.0e-06
-    output_cost_per_token: 4.0e-05
-    cache_creation_input_token_cost: 1.0e-05
-    cache_read_input_token_cost: 4.0e-07
-  model_info:
-    max_input_tokens: 1050000
-    max_output_tokens: 128000
-    supports_vision: true
-    supports_pdf_input: true
-- model_name: gpt-6.2-astra
-  litellm_params:
-    model: openrouter/openai/gpt-6.2-astra
-    order: 5
-    input_cost_per_token: 8.0e-06
-    output_cost_per_token: 4.0e-05
-    cache_creation_input_token_cost: 1.0e-05
-    cache_read_input_token_cost: 4.0e-07
-  model_info:
-    max_input_tokens: 1050000
-    max_output_tokens: 128000
-    supports_vision: true
-    supports_pdf_input: true
-- litellm_params:
-    api_base: os.environ/AZURE_OPENAI_API_BASE_SWEDEN
-    api_key: os.environ/AZURE_OPENAI_API_KEY_SWEDEN
     model: azure_ai/gpt-6.2-sol
     order: 4
     rpm: 150
@@ -690,33 +629,6 @@ model_list:
     api_base: os.environ/AZURE_OPENAI_API_BASE
     api_key: os.environ/AZURE_OPENAI_API_KEY
     input_cost_per_token: 5.0e-06
-    model: azure/gpt-image-2
-    order: 4
-    output_cost_per_token: 3.0e-05
-    rpm: 2
-  model_info:
-    base_model: azure/gpt-image-2
-    mode: image_generation
-    supports_vision: true
-  model_name: gpt-image-2
-- model_name: gpt-image-2
-  litellm_params:
-    model: openai/azure/openai/gpt-image-2
-    order: 5
-    api_base: https://router.requesty.ai/v1
-    api_key: os.environ/REQUESTY_API_KEY
-  model_info:
-    mode: image_generation
-- model_name: gpt-image-2
-  litellm_params:
-    model: openrouter/openai/gpt-image-2
-    order: 5
-  model_info:
-    mode: image_generation
-- litellm_params:
-    api_base: os.environ/AZURE_OPENAI_API_BASE
-    api_key: os.environ/AZURE_OPENAI_API_KEY
-    input_cost_per_token: 5.0e-06
     model: azure/gpt-image-2.5-flare
     order: 4
     output_cost_per_token: 3.0e-05
@@ -772,6 +684,10 @@ model_list:
     mode: image_generation
     supports_vision: true
   model_name: gpt-image-2.6-flare
+- model_name: gpt-image-2.6-flare
+  litellm_params:
+    model: openrouter/openai/gpt-image-2.6-flare
+    order: 5
 - litellm_params:
     api_base: os.environ/AZURE_OPENAI_API_BASE
     api_key: os.environ/AZURE_OPENAI_API_KEY
@@ -785,6 +701,10 @@ model_list:
     mode: image_generation
     supports_vision: true
   model_name: gpt-image-2.6-sunburst
+- model_name: gpt-image-2.6-sunburst
+  litellm_params:
+    model: openrouter/openai/gpt-image-2.6-sunburst
+    order: 5
 - model_name: hy4-flash
   litellm_params:
     model: fireworks_ai/accounts/fireworks/models/hy4-flash
