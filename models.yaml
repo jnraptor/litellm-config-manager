@@ -174,7 +174,3 @@ models:
     description: ''
     providers:
       openrouter: openai/gpt-image-2.6-sunburst
-  mimimax-m4:
-    display_name: mimimax-m4
-    description: ''
-    providers: {}
