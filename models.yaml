@@ -148,6 +148,7 @@ models:
     providers:
       openrouter: minimax/minimax-m4
       kilo: minimax/minimax-m4
+      fireworks: accounts/fireworks/models/minimax-m4
       requesty: minimaxi/minimax-m4
   deepseek-v4.1-flash-1214:
     display_name: deepseek-v4.1-flash-1214
@@ -173,3 +174,7 @@ models:
     description: ''
     providers:
       openrouter: openai/gpt-image-2.6-sunburst
+  mimimax-m4:
+    display_name: mimimax-m4
+    description: ''
+    providers: {}
