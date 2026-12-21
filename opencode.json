@@ -323,7 +323,7 @@
           "name": "minimax-m4",
           "limit": {
             "context": 1048576,
-            "output": 524288
+            "output": 943718
           },
           "modalities": {
             "input": [

@@ -777,7 +777,7 @@ model_list:
     cache_read_input_token_cost: 2.0e-07
   model_info:
     max_input_tokens: 1048576
-    max_output_tokens: 693000
+    max_output_tokens: 943718
     supports_vision: true
 - model_name: kimi-k3.1-pro
   litellm_params:
@@ -797,12 +797,12 @@ model_list:
   litellm_params:
     model: openrouter/moonshotai/kimi-k3.1-pro
     order: 5
-    input_cost_per_token: 2.07e-07
-    output_cost_per_token: 8.1e-06
-    cache_read_input_token_cost: 1.55e-07
+    input_cost_per_token: 2.298e-07
+    output_cost_per_token: 8.991e-06
+    cache_read_input_token_cost: 1.7205e-07
   model_info:
     max_input_tokens: 1048576
-    max_output_tokens: 693000
+    max_output_tokens: 943718
     supports_vision: true
 - litellm_params:
     api_base: os.environ/AZURE_MAI_API_BASE_EASTUS
@@ -941,7 +941,7 @@ model_list:
     cache_read_input_token_cost: 5.0e-08
   model_info:
     max_input_tokens: 1048576
-    max_output_tokens: 524288
+    max_output_tokens: 943718
     supports_vision: true
 - model_name: minimax-m4
   litellm_params:
@@ -964,7 +964,7 @@ model_list:
     cache_read_input_token_cost: 5.0e-08
   model_info:
     max_input_tokens: 1048576
-    max_output_tokens: 524288
+    max_output_tokens: 943718
     supports_vision: true
 - litellm_params:
     api_base: os.environ/AZURE_OPENAI_API_BASE_SWEDEN
