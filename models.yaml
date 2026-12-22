@@ -36,13 +36,6 @@ models:
     description: ''
     providers:
       openrouter: microsoft/mai-image-2.6
-  claude-opus-5-5:
-    display_name: claude-opus-5-5
-    description: ''
-    providers:
-      openrouter: anthropic/claude-opus-5.5
-      kilo: anthropic/claude-opus-5.5
-      requesty: claude-opus-5-5
   gpt-6-luna:
     display_name: gpt-6-luna
     description: ''
@@ -64,14 +57,6 @@ models:
       openrouter: openai/gpt-image-2.5-sunburst
       requesty: openai/gpt-image-2.5-sunburst
       azure_ai: gpt-image-2.5-sunburst
-  claude-sonnet-5-5:
-    display_name: claude-sonnet-5-5
-    description: ''
-    providers:
-      openrouter: anthropic/claude-sonnet-5.5
-      poe: claude-sonnet-5.5
-      kilo: anthropic/claude-sonnet-5.5
-      requesty: claude-sonnet-5-5
   claude-haiku-5-5:
     display_name: claude-haiku-5-5
     description: ''
@@ -105,13 +90,6 @@ models:
       kilo: openai/gpt-6.1-terra
       requesty: gpt-6.1-terra
       azure_ai: gpt-6.1-terra
-  claude-fable-5-2:
-    display_name: claude-fable-5-2
-    description: ''
-    providers:
-      openrouter: anthropic/claude-fable-5.2
-      kilo: anthropic/claude-fable-5.2
-      requesty: anthropic/claude-fable-5.2
   gpt-6.2-sol:
     display_name: gpt-6.2-sol
     description: ''
@@ -174,3 +152,17 @@ models:
     description: ''
     providers:
       openrouter: openai/gpt-image-2.6-sunburst
+  claude-sonnet-5-6:
+    display_name: claude-sonnet-5-6
+    description: ''
+    providers:
+      openrouter: anthropic/claude-sonnet-5.6
+      kilo: anthropic/claude-sonnet-5.6
+      requesty: claude-sonnet-5-6
+  claude-opus-5-6:
+    display_name: claude-opus-5-6
+    description: ''
+    providers:
+      openrouter: anthropic/claude-opus-5.6
+      kilo: anthropic/claude-opus-5.6
+      requesty: claude-opus-5-6
