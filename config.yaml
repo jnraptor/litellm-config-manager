@@ -182,7 +182,7 @@ model_list:
     cache_read_input_token_cost: 5.0e-09
   model_info:
     max_input_tokens: 1048576
-    max_output_tokens: 393216
+    max_output_tokens: 943718
     supports_vision: true
 - model_name: deepseek-v4.1-flash-1214
   litellm_params:
@@ -201,12 +201,12 @@ model_list:
   litellm_params:
     model: openrouter/deepseek/deepseek-v4.1-flash-1214
     order: 5
-    input_cost_per_token: 1.5e-07
-    output_cost_per_token: 6.0e-07
-    cache_read_input_token_cost: 3.0e-09
+    input_cost_per_token: 2.0e-08
+    output_cost_per_token: 1.0e-07
+    cache_read_input_token_cost: 1.8e-08
   model_info:
     max_input_tokens: 1048576
-    max_output_tokens: 393216
+    max_output_tokens: 943718
     supports_vision: true
 - model_name: glm-5.3-flash
   litellm_params:
@@ -252,9 +252,9 @@ model_list:
   litellm_params:
     model: openrouter/z-ai/glm-5.3-flash
     order: 5
-    input_cost_per_token: 1.1e-07
-    output_cost_per_token: 6.0e-07
-    cache_read_input_token_cost: 2.0e-08
+    input_cost_per_token: 7.5e-08
+    output_cost_per_token: 2.5e-07
+    cache_read_input_token_cost: 1.5e-08
   model_info:
     max_input_tokens: 1048576
     max_output_tokens: 943718
@@ -677,8 +677,8 @@ model_list:
     output_cost_per_token: 2.81e-07
     cache_read_input_token_cost: 3.0e-09
   model_info:
-    max_input_tokens: 1048576
-    max_output_tokens: 65536
+    max_input_tokens: 1024000
+    max_output_tokens: 64000
     supports_vision: true
 - model_name: hy4-flash
   litellm_params:
@@ -727,7 +727,7 @@ model_list:
     cache_read_input_token_cost: 2.0e-07
   model_info:
     max_input_tokens: 1048576
-    max_output_tokens: 943718
+    max_output_tokens: 1048575
     supports_vision: true
 - model_name: kimi-k3.1-pro
   litellm_params:
@@ -747,9 +747,9 @@ model_list:
   litellm_params:
     model: openrouter/moonshotai/kimi-k3.1-pro
     order: 5
-    input_cost_per_token: 2.298e-07
-    output_cost_per_token: 8.991e-06
-    cache_read_input_token_cost: 1.7205e-07
+    input_cost_per_token: 3.0e-07
+    output_cost_per_token: 8.0e-06
+    cache_read_input_token_cost: 1.5e-07
   model_info:
     max_input_tokens: 1048576
     max_output_tokens: 943718
@@ -841,7 +841,7 @@ model_list:
     cache_read_input_token_cost: 1.5e-08
   model_info:
     max_input_tokens: 1048576
-    max_output_tokens: 524288
+    max_output_tokens: 943718
     supports_vision: true
 - model_name: minimax-m3.1-flash
   litellm_params:
