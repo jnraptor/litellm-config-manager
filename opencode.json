@@ -247,7 +247,7 @@
           "name": "hy4-flash",
           "limit": {
             "context": 1048576,
-            "output": 65536
+            "output": 471859
           },
           "modalities": {
             "input": [
@@ -337,7 +337,7 @@
         "qwen4-max": {
           "name": "qwen4-max",
           "limit": {
-            "context": 1000000,
+            "context": 1048573,
             "output": 262144
           },
           "modalities": {
