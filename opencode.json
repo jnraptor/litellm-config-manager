@@ -243,22 +243,6 @@
             ]
           }
         },
-        "hy4-flash": {
-          "name": "hy4-flash",
-          "limit": {
-            "context": 1048576,
-            "output": 471859
-          },
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          }
-        },
         "hy4.1-flash": {
           "name": "hy4.1-flash",
           "limit": {

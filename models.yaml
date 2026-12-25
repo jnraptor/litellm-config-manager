@@ -97,14 +97,6 @@ models:
       openrouter: openai/gpt-6.2-sol
       kilo: openai/gpt-6.2-sol
       requesty: gpt-6.2-sol
-  hy4-flash:
-    display_name: hy4-flash
-    description: ''
-    providers:
-      openrouter: tencent/hy4-flash
-      kilo: tencent/hy4-flash
-      fireworks: accounts/fireworks/models/hy4-flash
-      requesty: tencent/hy4-flash
   qwen4-max:
     display_name: qwen4-max
     description: ''
