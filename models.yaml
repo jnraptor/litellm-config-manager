@@ -173,3 +173,4 @@ models:
     providers:
       openrouter: tencent/hy4.1-flash
       kilo: tencent/hy4.1-flash
+      fireworks: accounts/fireworks/models/hy4p1-flash
