@@ -173,3 +173,4 @@ models:
     providers:
       openrouter: moonshotai/kimi-k3.2-flash
       kilo: moonshotai/kimi-k3.2-flash
+      requesty: moonshot/kimi-k3.2-flash
