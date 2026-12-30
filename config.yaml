@@ -786,7 +786,7 @@ model_list:
     supports_vision: true
 - model_name: kimi-k3.2-flash
   litellm_params:
-    model: accounts/fireworks/models/kimi-k3p2-flash
+    model: fireworks_ai/accounts/fireworks/models/kimi-k3p2-flash
     order: 4
     api_key: os.environ/FIREWORKS_AI_API_KEY
     input_cost_per_token: 3.0e-07
