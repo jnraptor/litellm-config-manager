@@ -811,7 +811,7 @@ model_list:
     supports_vision: true
 - model_name: kimi-k3.2-flash
   litellm_params:
-    model: openai/moonshot/kimi-k3.2-flash
+    model: openai/kimi-k3.2-flash
     order: 5
     api_base: https://router.requesty.ai/v1
     api_key: os.environ/REQUESTY_API_KEY
@@ -822,6 +822,7 @@ model_list:
   model_info:
     max_input_tokens: 1048576
     max_output_tokens: 1048576
+    supports_vision: true
 - model_name: kimi-k3.2-flash
   litellm_params:
     model: openrouter/moonshotai/kimi-k3.2-flash
