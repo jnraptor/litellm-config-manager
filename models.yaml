@@ -174,3 +174,11 @@ models:
       openrouter: moonshotai/kimi-k3.2-flash
       kilo: moonshotai/kimi-k3.2-flash
       requesty: kimi-k3.2-flash
+  nemotron-3.5-super-vl:
+    display_name: nemotron-3.5-super-vl
+    description: ''
+    providers:
+      openrouter: nvidia/nemotron-3.5-super-vl
+      kilo: nvidia/nemotron-3.5-super-vl
+      fireworks: accounts/fireworks/models/nemotron-3p5-super-vl
+      requesty: nebius/nemotron-3.5-super-vl
