@@ -1091,7 +1091,6 @@ model_list:
     output_cost_per_token: 1.0e-09
   model_info:
     max_input_tokens: 200000
-    max_output_tokens: 8000
     supports_vision: true
   model_name: or-free
 - litellm_params:

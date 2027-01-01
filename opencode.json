@@ -369,10 +369,6 @@
         },
         "or-free": {
           "name": "or-free",
-          "limit": {
-            "context": 200000,
-            "output": 8000
-          },
           "modalities": {
             "input": [
               "text",
